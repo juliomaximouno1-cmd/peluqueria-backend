@@ -5,3 +5,8 @@ export const loginSchema = z.object({
   email: z.string().trim().email('Formato de correo inválido').max(100),
   password: z.string().min(4, 'La contraseña debe tener al menos 4 caracteres'),
 });
+
+// Esquema para validar recuperación de contraseña
+export const recoverPasswordSchema = z.object({
+  email: z.string().trim().email('Formato de correo inválido').max(150),
+});
